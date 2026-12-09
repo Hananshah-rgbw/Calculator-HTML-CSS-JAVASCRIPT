@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Beautiful Gradient Background */
+    background: linear-gradient(135deg, #1e1b4b, #4c1d95, #0f172a);
+}
+
+.calculator {
+    width: 340px;
+    padding: 25px;
+    border-radius: 24px;
+    /* Glassmorphism Effect */
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.4);
+}
+
+.display {
+    width: 100%;
+    height: 95px;
+    background: rgba(0, 0, 0, 0.35);
+    border-radius: 16px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.previous {
+    color: rgba(255, 255, 255, 0.6);
+    font-size: 16px;
+    min-height: 20px;
+}
+
+.current {
+    color: #ffffff;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    height: 60px;
+    border: none;
+    border-radius: 14px;
+    font-size: 20px;
+    font-weight: 500;
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.1);
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.btn:hover {
+    background: rgba(255, 255, 255, 0.22);
+    transform: translateY(-2px);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+/* Operator Buttons (+, -, *, /, %) */
+.operator {
+    color: #38bdf8;
+    background: rgba(56, 189, 248, 0.15);
+    font-weight: 600;
+}
+
+.operator:hover {
+    background: rgba(56, 189, 248, 0.28);
+}
+
+/* AC (All Clear) Button */
+.clear {
+    color: #fb7185;
+    background: rgba(251, 113, 133, 0.18);
+    font-weight: 600;
+}
+
+.clear:hover {
+    background: rgba(251, 113, 133, 0.3);
+}
+
+/* Zero Button (Takes 2 columns) */
+.zero {
+    grid-column: span 2;
+}
+
+/* Equals (=) Button */
+.equals {
+    background: linear-gradient(135deg, #6366f1, #ec4899);
+    color: #ffffff;
+    font-weight: bold;
+    border: none;
+}
+
+.equals:hover {
+    opacity: 0.9;
+    box-shadow: 0 5px 15px rgba(236, 72, 153, 0.4);
+}
